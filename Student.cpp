@@ -43,10 +43,10 @@ public:
         this->studentId = studentId;
     }
     
-    // Display function (equivalent to toString)
+    // Display function (equivalent to toString) - Modified on master
     void display() const {
-        std::cout << "Student{name='" << name << "', age=" << age 
-                  << ", studentId='" << studentId << "'}" << std::endl;
+        std::cout << "Student Information: " << name << " (Age: " << age 
+                  << ", ID: " << studentId << ")" << std::endl;
     }
     
     // Destructor
