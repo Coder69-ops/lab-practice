@@ -1,0 +1,16 @@
+# Ignore specific files
+ignore.txt
+
+# Ignore compiled C++ files
+*.o
+*.exe
+*.out
+
+# Ignore IDE files
+.vscode/
+*.swp
+*.swo
+
+# Ignore system files
+.DS_Store
+Thumbs.db
